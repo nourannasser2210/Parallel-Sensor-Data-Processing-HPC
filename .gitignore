@@ -1,0 +1,39 @@
+# Generated binaries and compiler output
+*.exe
+*.out
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dll
+*.lib
+*.exp
+*.d
+x64/
+x86/
+Debug/
+Release/
+build/
+
+# Local IDE files
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+.vscode/
+
+# Runtime output; retain the empty output directory
+Results/*
+!Results/.gitkeep
+
+# Private university submission documents and logs
+Report/
+*.docx
+*.pdf
+*.zip
+*.rar
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
